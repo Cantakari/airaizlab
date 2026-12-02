@@ -1,0 +1,10 @@
+# Credenciales y configuración local (no subir a GitHub)
+config/conexion.php
+config/ia_config.php
+
+# Archivos temporales o de sistema
+.DS_Store
+Thumbs.db
+*.log
+*.rar
+*.zip
